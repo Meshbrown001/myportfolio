@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meshack Brown | Full-Stack Developer</title>
+
+    <meta name="description" content="Meshack Brown, full-stack developer in Nairobi building web platforms with Django REST Framework, PostgreSQL and JavaScript, including M-PESA payment integration.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Meshack Brown | Full-Stack Developer">
+    <meta property="og:description" content="Django and JavaScript developer building payment and school platforms.">
+    <meta property="og:url" content="https://meshbrown001.github.io/">
+    <meta property="og:image" content="https://meshbrown001.github.io/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script>
+      (function () {
+        const saved = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+      })();
+    </script>
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#hero" class="logo">Meshack</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+        <div class="nav-links" id="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <h1>Hi, I'm Meshack</h1>
+        <p>Full-stack developer building payment and dashboard systems with Django, HTML, CSS and JavaScript.</p>
+        <a href="#projects">See my work</a>
+      </section>
+
+      <section id="about">
+        <h2>About</h2>
+        <p>I'm Meshack, a full-stack developer based in Kenya. I build web systems that handle real money and real records for organisations that are moving off paper and spreadsheets.</p>
+        <p>Most of my work is in Django and Django REST Framework with PostgreSQL, paired with clean HTML, CSS and JavaScript frontends. I've integrated M-PESA payments for a welfare SACCO and built a student portal with automated admissions for a Nairobi school.</p>
+        <p>I care about code that's secure, easy for clients to manage themselves, and fast on the phones their users actually have.</p>
+        <p>Currently open to full-time roles and freelance projects.</p>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Backend</h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Django</li>
+              <li>Django REST Framework</li>
+              <li>REST APIs</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Database</h3>
+            <ul class="tags">
+              <li>PostgreSQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Payments</h3>
+            <ul class="tags">
+              <li>M-PESA API</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+
+          <article class="project">
+            <h3>Nyikwa Abiya Welfare: SACCO Platform</h3>
+            <p>A web platform for a welfare group (SACCO) where members register, make monthly contributions through M-PESA, and track their savings online, replacing manual record-keeping.</p>
+            <p>My role: designed and built the full stack, including the member registration and login flow, the contribution tracking, and the M-PESA payment integration.</p>
+            <ul class="tags">
+              <li>Django REST Framework</li>
+              <li>PostgreSQL</li>
+              <li>JavaScript</li>
+              <li>M-PESA API</li>
+            </ul>
+            <a href="https://nyikwa-frontend.onrender.com/" target="_blank" rel="noopener noreferrer">Live site</a>
+            <p class="note">Code available on request</p>
+          </article>
+
+          <article class="project">
+            <h3>Jiana Academy: School Website &amp; Student Portal</h3>
+            <p>A website and student portal where students can access school resources online, such as revision materials.</p>
+            <p>My role: built the full stack, including the REST API, the registration flow with automatic admission numbers, and a JavaScript frontend that loads its content from the API.</p>
+            <ul class="tags">
+              <li>Django REST Framework</li>
+              <li>PostgreSQL</li>
+              <li>JavaScript</li>
+              <li>HTML/CSS</li>
+            </ul>
+            <a href="https://jianaacademy.onrender.com/" target="_blank" rel="noopener noreferrer">Live site</a>
+            <p class="note">Code available on request</p>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="contact-links">
+          <a href="mailto:brwnmesh@gmail.com">Email me</a>
+          <a href="https://github.com/Meshbrown001" class="button-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/mesh-brown-577454437" class="button-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Meshack Brown</p>
+    </footer>
+  </body>
+</html>
